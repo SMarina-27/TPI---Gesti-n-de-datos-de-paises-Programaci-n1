@@ -86,6 +86,6 @@ Japón,125800000,377975,Asia
 
 ## Links
 
-- Repositorio: •	https://github.com/SMarina-27/TPI-Gestion-de-datos-de-paises-Programacion-1.git
-- Video demostrativo: [URL del video]
-- Documentación PDF: [URL del PDF]
+- Repositorio: https://github.com/SMarina-27/TPI-Gestion-de-datos-de-paises-Programacion-1.git
+- Video demostrativo: https://drive.google.com/file/d/1R3fsCMzxnRuYW5hpoQG-Rj5q344ngghf/view?usp=sharing
+- Documentación PDF: https://drive.google.com/file/d/10JrSMl-rA4AXfnEzlXLPFV69OHobthVT/view?usp=sharing
